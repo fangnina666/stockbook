@@ -4,11 +4,13 @@
     - 12 月
       - 2026-12-01
         - [wavescore-zhi-biao-shuo-ming-wen-jian](/reports_his/wavescore-zhi-biao-shuo-ming-wen-jian.md)
+        - [📌 選股摘要 (20261201)](/reports_his/result_combined_reco_20261201.md)
         - [email_body](/reports_his/email_body.md)
         - [README](/reports_his/README.md)
     - 11 月
       - 2026-11-30
         - [result_美股_20261130_113335](/reports_his/result_美股_20261130_113335.md)
+        - [result_台股券商分點_20261130](/reports_his/result_台股券商分點_20261130.md)
       - 2026-11-28
         - [📌 選股摘要 (20261128)](/reports_his/result_combined_reco_20261128.md)
       - 2026-11-27
