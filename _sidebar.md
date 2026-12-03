@@ -1,14 +1,29 @@
 - [首頁](/README.md)
 - 報告列表
   - 2026 年
-    - 11 月
-      - 2026-11-30
+    - 12 月
+      - 2026-12-03
         - [wavescore-zhi-biao-shuo-ming-wen-jian](/reports_his/wavescore-zhi-biao-shuo-ming-wen-jian.md)
         - [email_body](/reports_his/email_body.md)
         - [README](/reports_his/README.md)
+      - 2026-12-02
+        - [result_美股_20261202_200144](/reports_his/result_美股_20261202_200144.md)
+        - [📌 選股摘要 (20261202)](/reports_his/result_combined_reco_20261202.md)
+      - 2026-12-01
+        - [result_美股_20261201_141055](/reports_his/result_美股_20261201_141055.md)
+        - [result_法人進出_20261201](/reports_his/result_法人進出_20261201.md)
+        - [result_法人偷偷買_20261201](/reports_his/result_法人偷偷買_20261201.md)
+        - [result_台股券商分點_20261201](/reports_his/result_台股券商分點_20261201.md)
+        - [📌 選股摘要 (20261201)](/reports_his/result_combined_reco_20261201.md)
+    - 11 月
+      - 2026-11-30
+        - [result_美股_20261130_113335](/reports_his/result_美股_20261130_113335.md)
+        - [result_台股券商分點_20261130](/reports_his/result_台股券商分點_20261130.md)
       - 2026-11-28
         - [📌 選股摘要 (20261128)](/reports_his/result_combined_reco_20261128.md)
       - 2026-11-27
+        - [result_法人進出_20261127](/reports_his/result_法人進出_20261127.md)
+        - [result_法人偷偷買_20261127](/reports_his/result_法人偷偷買_20261127.md)
         - [result_台股券商分點_20261127](/reports_his/result_台股券商分點_20261127.md)
         - [📌 選股摘要 (20261127)](/reports_his/result_combined_reco_20261127.md)
       - 2026-11-26
