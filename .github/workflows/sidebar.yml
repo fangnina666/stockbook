@@ -1,8 +1,7 @@
 name: Sync reports_his & Generate _sidebar.md
 
 on:
-  schedule:
-    - cron: '0 * * * *'   # 每天 00:00 UTC（台灣 08:00）
+  # 排程已停用：報告改由 fangnina666/gitbook 直接提供（保留手動觸發）
   workflow_dispatch:
 
 permissions:
